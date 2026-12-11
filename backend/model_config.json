@@ -1,0 +1,96 @@
+{
+  "nama_model": "XGBoost Skenario B+ (tanpa SMOTE), tuned RandomizedSearchCV",
+  "fitur": [
+    "JK",
+    "Usia_Bulan",
+    "BB_Lahir",
+    "TB_Lahir",
+    "Berat",
+    "BB_per_Usia",
+    "Delta_BB",
+    "Rasio_BB",
+    "BB_per_TB_Lahir",
+    "Delta_BB_per_Usia"
+  ],
+  "threshold": {
+    "tinggi": 0.6043094396591187,
+    "sedang": 0.33977875113487244
+  },
+  "median_imputer": {
+    "JK": 1.0,
+    "Usia_Bulan": 36.06666666666667,
+    "BB_Lahir": 3.1,
+    "TB_Lahir": 49.0,
+    "Berat": 12.5,
+    "BB_per_Usia": 0.3549951503394762,
+    "Delta_BB": 9.399999999999999,
+    "Rasio_BB": 4.0,
+    "BB_per_TB_Lahir": 0.25510204081632654,
+    "Delta_BB_per_Usia": 0.26628057059523613
+  },
+  "data_train": {
+    "jumlah_anak": 1449,
+    "jumlah_stunting": 64
+  },
+  "tingkat_oof_train": {
+    "tinggi": {
+      "jumlah_anak": 128,
+      "jumlah_stunting": 45
+    },
+    "sedang": {
+      "jumlah_anak": 98,
+      "jumlah_stunting": 7
+    },
+    "rendah": {
+      "jumlah_anak": 1223,
+      "jumlah_stunting": 12
+    }
+  },
+  "holdout": {
+    "jumlah_anak": 363,
+    "jumlah_stunting": 16,
+    "roc_auc": 0.862,
+    "pr_auc": 0.434,
+    "pada_threshold_sedang": {
+      "threshold": 0.3398,
+      "recall": 0.625,
+      "precision": 0.167,
+      "spesifisitas": 0.856,
+      "tp": 10,
+      "fp": 50,
+      "fn": 6,
+      "ditandai": 60
+    },
+    "pada_threshold_tinggi": {
+      "threshold": 0.6043,
+      "recall": 0.5,
+      "precision": 0.364,
+      "spesifisitas": 0.96,
+      "tp": 8,
+      "fp": 14,
+      "fn": 8,
+      "ditandai": 22
+    },
+    "tingkat": {
+      "tinggi": {
+        "jumlah_anak": 22,
+        "jumlah_stunting": 8
+      },
+      "sedang": {
+        "jumlah_anak": 38,
+        "jumlah_stunting": 2
+      },
+      "rendah": {
+        "jumlah_anak": 303,
+        "jumlah_stunting": 6
+      }
+    }
+  },
+  "versi": {
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "dibuat": "2026-11-26T11:54:39"
+}

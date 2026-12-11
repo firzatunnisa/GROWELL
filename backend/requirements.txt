@@ -1,0 +1,16 @@
+# Versi dipatok (==) agar model_stunting.pkl dimuat oleh pustaka yang sama persis
+# dengan saat model diekspor. Perbedaan versi inilah yang menyebabkan metrik sistem
+# sempat berbeda dari notebook (kendala K10).
+#
+# PENTING: setelah menjalankan Bab 16 di notebook, salin angka versi yang dicetak
+# sel ekspor (lihat kunci "versi" di model_config.json) ke empat baris di bawah ini.
+scikit-learn==1.9.1
+xgboost==3.4.1
+pandas==3.0.5
+numpy==2.5.3
+
+# Pustaka layanan web dan pendukung
+Flask>=3.0.0
+flask-cors>=4.0.0
+shap>=0.45.0
+joblib>=1.3.0
